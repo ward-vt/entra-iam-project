@@ -222,7 +222,7 @@ During this project the following limitations were noted on the free tier:
 - [ ] Configure Named Locations for geographic access restrictions
 - [ ] Implement Self-Service Password Reset (SSPR)
 - [ ] Add custom domain name (replace onmicrosoft.com)
-- [ ] Configure Microsoft Sentinel for SIEM integration
+- [x] Configure Microsoft Sentinel for SIEM integration (Audit Logs connected; see [Microsoft-Sentinel-SIEM-Lab](https://github.com/ward-vt/Microsoft-Sentinel-SIEM-Lab))
 - [ ] Implement Privileged Identity Management (PIM) with P2 license
 - [ ] Add dynamic group membership rules
 - [ ] Configure Access Reviews
